@@ -1,3 +1,5 @@
+[![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
+
 # SVG API Project
 This project seeks to showcase all the amazing things that SVG's can do! The SVG API is a powerful open-source vector graphic standard, optimized for web use.
 
